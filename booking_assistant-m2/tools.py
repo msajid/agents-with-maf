@@ -18,8 +18,6 @@ FREE_SLOTS_FILE = CLINIC_DIR / "slots.json"
 def now_utc() -> str:
     return datetime.now(timezone.utc).isoformat()
 
-def patient_appointments_folder(patient_id: str) -> Path:
-    return PATIENTS_DIR / patient_id / "appointments"
 
 def read_json(path: Path, default):
     if not path.exists():
