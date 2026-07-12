@@ -217,5 +217,9 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Local file-system state for demo
-data/
+# Demo runtime state -- regenerated automatically the first time each demo runs.
+# Seed/reference data (data/clinic/*.json, data/patients/*/profile.json, and the
+# example booked appointments under data/patients/*/appointments/) IS tracked,
+# since the demos need it to work right after a fresh clone.
+**/data/patients/*/session.json
+booking_assistant-m3-durable/checkpoints/

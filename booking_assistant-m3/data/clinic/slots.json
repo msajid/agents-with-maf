@@ -1,0 +1,1190 @@
+[
+  {
+    "slot_id": "S-1-20260618-09",
+    "dentist_id": 1,
+    "date": "2026-06-18",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260618-14",
+    "dentist_id": 2,
+    "date": "2026-06-18",
+    "start_time": "14:00",
+    "end_time": "15:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260618-11",
+    "dentist_id": 3,
+    "date": "2026-06-18",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260618-15",
+    "dentist_id": 4,
+    "date": "2026-06-18",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260618-08",
+    "dentist_id": 5,
+    "date": "2026-06-18",
+    "start_time": "08:00",
+    "end_time": "09:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260619-09",
+    "dentist_id": 1,
+    "date": "2026-06-19",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260619-14",
+    "dentist_id": 2,
+    "date": "2026-06-19",
+    "start_time": "14:00",
+    "end_time": "15:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260619-11",
+    "dentist_id": 3,
+    "date": "2026-06-19",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260619-15",
+    "dentist_id": 4,
+    "date": "2026-06-19",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260619-08",
+    "dentist_id": 5,
+    "date": "2026-06-19",
+    "start_time": "08:00",
+    "end_time": "09:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260620-09",
+    "dentist_id": 1,
+    "date": "2026-06-20",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260620-14",
+    "dentist_id": 2,
+    "date": "2026-06-20",
+    "start_time": "14:00",
+    "end_time": "15:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260620-11",
+    "dentist_id": 3,
+    "date": "2026-06-20",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260620-15",
+    "dentist_id": 4,
+    "date": "2026-06-20",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260620-08",
+    "dentist_id": 5,
+    "date": "2026-06-20",
+    "start_time": "08:00",
+    "end_time": "09:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260621-09",
+    "dentist_id": 1,
+    "date": "2026-06-21",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260621-14",
+    "dentist_id": 2,
+    "date": "2026-06-21",
+    "start_time": "14:00",
+    "end_time": "15:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260621-11",
+    "dentist_id": 3,
+    "date": "2026-06-21",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260621-15",
+    "dentist_id": 4,
+    "date": "2026-06-21",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260621-08",
+    "dentist_id": 5,
+    "date": "2026-06-21",
+    "start_time": "08:00",
+    "end_time": "09:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260622-09",
+    "dentist_id": 1,
+    "date": "2026-06-22",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260622-14",
+    "dentist_id": 2,
+    "date": "2026-06-22",
+    "start_time": "14:00",
+    "end_time": "15:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260622-11",
+    "dentist_id": 3,
+    "date": "2026-06-22",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260622-15",
+    "dentist_id": 4,
+    "date": "2026-06-22",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260622-08",
+    "dentist_id": 5,
+    "date": "2026-06-22",
+    "start_time": "08:00",
+    "end_time": "09:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260623-09",
+    "dentist_id": 1,
+    "date": "2026-06-23",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260623-14",
+    "dentist_id": 2,
+    "date": "2026-06-23",
+    "start_time": "14:00",
+    "end_time": "15:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260623-11",
+    "dentist_id": 3,
+    "date": "2026-06-23",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260623-15",
+    "dentist_id": 4,
+    "date": "2026-06-23",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260623-08",
+    "dentist_id": 5,
+    "date": "2026-06-23",
+    "start_time": "08:00",
+    "end_time": "09:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260624-09",
+    "dentist_id": 1,
+    "date": "2026-06-24",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260624-14",
+    "dentist_id": 2,
+    "date": "2026-06-24",
+    "start_time": "14:00",
+    "end_time": "15:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260624-11",
+    "dentist_id": 3,
+    "date": "2026-06-24",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260624-15",
+    "dentist_id": 4,
+    "date": "2026-06-24",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260624-08",
+    "dentist_id": 5,
+    "date": "2026-06-24",
+    "start_time": "08:00",
+    "end_time": "09:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260625-09",
+    "dentist_id": 1,
+    "date": "2026-06-25",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260625-09",
+    "dentist_id": 2,
+    "date": "2026-06-25",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260625-09",
+    "dentist_id": 3,
+    "date": "2026-06-25",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260625-10",
+    "dentist_id": 4,
+    "date": "2026-06-25",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260625-08",
+    "dentist_id": 5,
+    "date": "2026-06-25",
+    "start_time": "08:00",
+    "end_time": "09:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260626-10",
+    "dentist_id": 1,
+    "date": "2026-06-26",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260626-10",
+    "dentist_id": 2,
+    "date": "2026-06-26",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260626-11",
+    "dentist_id": 3,
+    "date": "2026-06-26",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260626-09",
+    "dentist_id": 5,
+    "date": "2026-06-26",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-4-20260628-11",
+    "dentist_id": 4,
+    "date": "2026-06-28",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260629-11",
+    "dentist_id": 1,
+    "date": "2026-06-29",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260629-11",
+    "dentist_id": 2,
+    "date": "2026-06-29",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260629-13",
+    "dentist_id": 3,
+    "date": "2026-06-29",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260629-13",
+    "dentist_id": 4,
+    "date": "2026-06-29",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260629-10",
+    "dentist_id": 5,
+    "date": "2026-06-29",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260630-13",
+    "dentist_id": 1,
+    "date": "2026-06-30",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-1-20260630-16",
+    "dentist_id": 1,
+    "date": "2026-06-30",
+    "start_time": "16:00",
+    "end_time": "17:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260630-13",
+    "dentist_id": 2,
+    "date": "2026-06-30",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260630-16",
+    "dentist_id": 2,
+    "date": "2026-06-30",
+    "start_time": "16:00",
+    "end_time": "17:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260630-15",
+    "dentist_id": 3,
+    "date": "2026-06-30",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260630-09",
+    "dentist_id": 3,
+    "date": "2026-06-30",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260630-15",
+    "dentist_id": 4,
+    "date": "2026-06-30",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260630-10",
+    "dentist_id": 4,
+    "date": "2026-06-30",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260630-12",
+    "dentist_id": 5,
+    "date": "2026-06-30",
+    "start_time": "12:00",
+    "end_time": "13:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260630-15",
+    "dentist_id": 5,
+    "date": "2026-06-30",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260701-15",
+    "dentist_id": 1,
+    "date": "2026-07-01",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260701-14",
+    "dentist_id": 2,
+    "date": "2026-07-01",
+    "start_time": "14:00",
+    "end_time": "15:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260701-16",
+    "dentist_id": 3,
+    "date": "2026-07-01",
+    "start_time": "16:00",
+    "end_time": "17:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260701-17",
+    "dentist_id": 4,
+    "date": "2026-07-01",
+    "start_time": "17:00",
+    "end_time": "18:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260701-13",
+    "dentist_id": 5,
+    "date": "2026-07-01",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260702-16",
+    "dentist_id": 1,
+    "date": "2026-07-02",
+    "start_time": "16:00",
+    "end_time": "17:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260702-16",
+    "dentist_id": 2,
+    "date": "2026-07-02",
+    "start_time": "16:00",
+    "end_time": "17:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260702-09",
+    "dentist_id": 3,
+    "date": "2026-07-02",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260702-10",
+    "dentist_id": 4,
+    "date": "2026-07-02",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260702-15",
+    "dentist_id": 5,
+    "date": "2026-07-02",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260703-09",
+    "dentist_id": 1,
+    "date": "2026-07-03",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260703-09",
+    "dentist_id": 2,
+    "date": "2026-07-03",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260703-11",
+    "dentist_id": 3,
+    "date": "2026-07-03",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260703-08",
+    "dentist_id": 5,
+    "date": "2026-07-03",
+    "start_time": "08:00",
+    "end_time": "09:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-4-20260705-11",
+    "dentist_id": 4,
+    "date": "2026-07-05",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260706-10",
+    "dentist_id": 1,
+    "date": "2026-07-06",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-1-20260706-13",
+    "dentist_id": 1,
+    "date": "2026-07-06",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260706-10",
+    "dentist_id": 2,
+    "date": "2026-07-06",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260706-13",
+    "dentist_id": 2,
+    "date": "2026-07-06",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260706-13",
+    "dentist_id": 3,
+    "date": "2026-07-06",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260706-16",
+    "dentist_id": 3,
+    "date": "2026-07-06",
+    "start_time": "16:00",
+    "end_time": "17:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260706-13",
+    "dentist_id": 4,
+    "date": "2026-07-06",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260706-17",
+    "dentist_id": 4,
+    "date": "2026-07-06",
+    "start_time": "17:00",
+    "end_time": "18:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260706-09",
+    "dentist_id": 5,
+    "date": "2026-07-06",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260706-12",
+    "dentist_id": 5,
+    "date": "2026-07-06",
+    "start_time": "12:00",
+    "end_time": "13:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260707-11",
+    "dentist_id": 1,
+    "date": "2026-07-07",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260707-11",
+    "dentist_id": 2,
+    "date": "2026-07-07",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260707-15",
+    "dentist_id": 3,
+    "date": "2026-07-07",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260707-15",
+    "dentist_id": 4,
+    "date": "2026-07-07",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260707-10",
+    "dentist_id": 5,
+    "date": "2026-07-07",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260708-13",
+    "dentist_id": 1,
+    "date": "2026-07-08",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260708-13",
+    "dentist_id": 2,
+    "date": "2026-07-08",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260708-16",
+    "dentist_id": 3,
+    "date": "2026-07-08",
+    "start_time": "16:00",
+    "end_time": "17:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260708-17",
+    "dentist_id": 4,
+    "date": "2026-07-08",
+    "start_time": "17:00",
+    "end_time": "18:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260708-12",
+    "dentist_id": 5,
+    "date": "2026-07-08",
+    "start_time": "12:00",
+    "end_time": "13:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260709-15",
+    "dentist_id": 1,
+    "date": "2026-07-09",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260709-14",
+    "dentist_id": 2,
+    "date": "2026-07-09",
+    "start_time": "14:00",
+    "end_time": "15:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260709-09",
+    "dentist_id": 3,
+    "date": "2026-07-09",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260709-10",
+    "dentist_id": 4,
+    "date": "2026-07-09",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260709-13",
+    "dentist_id": 5,
+    "date": "2026-07-09",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260710-16",
+    "dentist_id": 1,
+    "date": "2026-07-10",
+    "start_time": "16:00",
+    "end_time": "17:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-1-20260710-10",
+    "dentist_id": 1,
+    "date": "2026-07-10",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260710-16",
+    "dentist_id": 2,
+    "date": "2026-07-10",
+    "start_time": "16:00",
+    "end_time": "17:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260710-10",
+    "dentist_id": 2,
+    "date": "2026-07-10",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260710-11",
+    "dentist_id": 3,
+    "date": "2026-07-10",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260710-15",
+    "dentist_id": 3,
+    "date": "2026-07-10",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260710-15",
+    "dentist_id": 5,
+    "date": "2026-07-10",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260710-09",
+    "dentist_id": 5,
+    "date": "2026-07-10",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-4-20260712-11",
+    "dentist_id": 4,
+    "date": "2026-07-12",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260712-15",
+    "dentist_id": 4,
+    "date": "2026-07-12",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260713-09",
+    "dentist_id": 1,
+    "date": "2026-07-13",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260713-09",
+    "dentist_id": 2,
+    "date": "2026-07-13",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260713-13",
+    "dentist_id": 3,
+    "date": "2026-07-13",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260713-13",
+    "dentist_id": 4,
+    "date": "2026-07-13",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260713-08",
+    "dentist_id": 5,
+    "date": "2026-07-13",
+    "start_time": "08:00",
+    "end_time": "09:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260714-10",
+    "dentist_id": 1,
+    "date": "2026-07-14",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260714-10",
+    "dentist_id": 2,
+    "date": "2026-07-14",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260714-15",
+    "dentist_id": 3,
+    "date": "2026-07-14",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260714-15",
+    "dentist_id": 4,
+    "date": "2026-07-14",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260714-09",
+    "dentist_id": 5,
+    "date": "2026-07-14",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260715-11",
+    "dentist_id": 1,
+    "date": "2026-07-15",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260715-11",
+    "dentist_id": 2,
+    "date": "2026-07-15",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260715-16",
+    "dentist_id": 3,
+    "date": "2026-07-15",
+    "start_time": "16:00",
+    "end_time": "17:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260715-17",
+    "dentist_id": 4,
+    "date": "2026-07-15",
+    "start_time": "17:00",
+    "end_time": "18:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260715-10",
+    "dentist_id": 5,
+    "date": "2026-07-15",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260716-13",
+    "dentist_id": 1,
+    "date": "2026-07-16",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-1-20260716-16",
+    "dentist_id": 1,
+    "date": "2026-07-16",
+    "start_time": "16:00",
+    "end_time": "17:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260716-13",
+    "dentist_id": 2,
+    "date": "2026-07-16",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260716-16",
+    "dentist_id": 2,
+    "date": "2026-07-16",
+    "start_time": "16:00",
+    "end_time": "17:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260716-09",
+    "dentist_id": 3,
+    "date": "2026-07-16",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260716-13",
+    "dentist_id": 3,
+    "date": "2026-07-16",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260716-10",
+    "dentist_id": 4,
+    "date": "2026-07-16",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260716-13",
+    "dentist_id": 4,
+    "date": "2026-07-16",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260716-12",
+    "dentist_id": 5,
+    "date": "2026-07-16",
+    "start_time": "12:00",
+    "end_time": "13:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260716-15",
+    "dentist_id": 5,
+    "date": "2026-07-16",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260717-15",
+    "dentist_id": 1,
+    "date": "2026-07-17",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260717-14",
+    "dentist_id": 2,
+    "date": "2026-07-17",
+    "start_time": "14:00",
+    "end_time": "15:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260717-11",
+    "dentist_id": 3,
+    "date": "2026-07-17",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260717-13",
+    "dentist_id": 5,
+    "date": "2026-07-17",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Al Reem Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-4-20260719-11",
+    "dentist_id": 4,
+    "date": "2026-07-19",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+
+  {
+    "slot_id": "S-1-20260720-16",
+    "dentist_id": 1,
+    "date": "2026-07-20",
+    "start_time": "16:00",
+    "end_time": "17:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-2-20260720-16",
+    "dentist_id": 2,
+    "date": "2026-07-20",
+    "start_time": "16:00",
+    "end_time": "17:00",
+    "branch": "Marina Dental Clinic"
+  },
+  {
+    "slot_id": "S-3-20260720-13",
+    "dentist_id": 3,
+    "date": "2026-07-20",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Downtown Dental Clinic"
+  },
+  {
+    "slot_id": "S-4-20260720-13",
+    "dentist_id": 4,
+    "date": "2026-07-20",
+    "start_time": "13:00",
+    "end_time": "14:00",
+    "branch": "Khalifa City Dental Clinic"
+  },
+  {
+    "slot_id": "S-5-20260720-15",
+    "dentist_id": 5,
+    "date": "2026-07-20",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "branch": "Al Reem Dental Clinic"
+  }
+]

@@ -4,8 +4,9 @@ python-dotenv
 pydantic
 pydantic-settings
 agent-framework-devui --pre
-agent-framework-declarative 
+agent-framework-declarative
 agent-framework-foundry --pre
+agent-framework-orchestrations --pre
 jinja2
 azure-monitor-opentelemetry
 tzdata
