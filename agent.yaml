@@ -1,0 +1,11 @@
+name: agents-with-maf
+dockerfile_path: booking_assistant-m3-deploy/Dockerfile
+resources:
+  cpu: '2.0'
+  memory: 4.0Gi
+protocols:
+  - protocol: responses
+    version: 1.0.0
+environment_variables:
+  - name: MODEL_DEPLOYMENT_NAME
+    value: gpt-5.2

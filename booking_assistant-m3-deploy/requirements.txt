@@ -1,0 +1,13 @@
+agent-framework
+agent-framework-openai
+python-dotenv
+pydantic
+pydantic-settings
+agent-framework-devui --pre
+agent-framework-declarative
+agent-framework-foundry --pre
+agent-framework-orchestrations --pre
+agent-framework-foundry-hosting==1.0.0a260618
+jinja2
+azure-monitor-opentelemetry
+tzdata

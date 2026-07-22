@@ -1,0 +1,14 @@
+# Optional: only consumed if you choose the `azd ai agent` deployment path
+# instead of the raw Azure CLI / REST steps. Not read by `foundry_host.py`,
+# the Dockerfile, or the `az`-based deployment flow.
+name: booking-agent-demo
+kind: hosted
+protocols:
+  - protocol: responses
+    version: 1.0.0
+resources:
+  cpu: "2.0"
+  memory: 4.0Gi
+environment_variables:
+  - name: MODEL_DEPLOYMENT_NAME
+    value: ${MODEL_DEPLOYMENT_NAME}

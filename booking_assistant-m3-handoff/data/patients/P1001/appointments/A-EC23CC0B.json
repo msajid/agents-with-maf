@@ -1,0 +1,15 @@
+{
+  "appointment_id": "A-EC23CC0B",
+  "patient_id": "P1001\\",
+  "patient_name": "Ayesha Khan",
+  "dentist_id": 4,
+  "dentist_name": "Dr. Amina Hassan",
+  "visit_reason": "General check-up",
+  "slot_id": "S-4-20260722-12",
+  "date": "2026-07-22",
+  "start_time": "12:00",
+  "end_time": "13:00",
+  "branch": "Khalifa City Dental Clinic",
+  "status": "booked",
+  "created_at": "2026-07-22T19:40:36.633556+00:00"
+}

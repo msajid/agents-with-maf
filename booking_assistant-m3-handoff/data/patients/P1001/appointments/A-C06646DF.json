@@ -1,0 +1,15 @@
+{
+  "appointment_id": "A-C06646DF",
+  "patient_id": "P1001",
+  "patient_name": "Ayesha Khan",
+  "dentist_id": 3,
+  "dentist_name": "Dr. Sara Ahmed",
+  "visit_reason": "general dental cleaning",
+  "slot_id": "S-3-20260618-11",
+  "date": "2026-06-18",
+  "start_time": "11:00",
+  "end_time": "12:00",
+  "branch": "Downtown Dental Clinic",
+  "status": "booked",
+  "created_at": "2026-06-17T17:18:53.994907+00:00"
+}

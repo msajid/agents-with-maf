@@ -1,0 +1,16 @@
+.venv
+.git
+__pycache__
+**/__pycache__
+*.pyc
+.env
+**/.env
+build-source-*.tar.gz
+.foundry
+.devcontainer
+booking_assistant-m1
+booking_assistant-m2
+booking_assistant-m3
+booking_assistant-m3-hitl
+booking_assistant-m3-handoff
+weather

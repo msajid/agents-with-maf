@@ -1,0 +1,71 @@
+{
+  "clinic_name": "Dental Clinic",
+  "branches": [
+    {
+      "name": "Downtown Dental Clinic",
+      "phone": "+971-2-555-0101",
+      "opening_hours": {
+        "Monday-Friday": "8:00 AM - 8:00 PM",
+        "Saturday": "9:00 AM - 3:00 PM",
+        "Sunday": "Closed"
+      }
+    },
+    {
+      "name": "Marina Dental Clinic",
+      "phone": "+971-2-555-0102",
+      "opening_hours": {
+        "Monday-Friday": "9:00 AM - 7:00 PM",
+        "Saturday": "10:00 AM - 4:00 PM",
+        "Sunday": "Closed"
+      }
+    },
+    {
+      "name": "Khalifa City Dental Clinic",
+      "phone": "+971-2-555-0103",
+      "opening_hours": {
+        "Sunday-Thursday": "10:00 AM - 6:00 PM",
+        "Friday": "Closed",
+        "Saturday": "10:00 AM - 2:00 PM"
+      }
+    },
+    {
+      "name": "Al Reem Dental Clinic",
+      "phone": "+971-2-555-0104",
+      "opening_hours": {
+        "Monday-Friday": "8:00 AM - 4:00 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed"
+      }
+    }
+  ],
+  "policies": [
+    {
+      "topic": "Cancellation and rescheduling",
+      "policy": "Appointments can be cancelled or rescheduled free of charge up to 24 hours before the appointment time. Cancellations with less than 24 hours notice incur a 100 AED fee. No-shows are charged 50% of the consultation fee."
+    },
+    {
+      "topic": "Late arrival",
+      "policy": "There is a 15-minute grace period. Patients arriving more than 15 minutes late may need to be rescheduled so other patients are not delayed."
+    },
+    {
+      "topic": "Insurance",
+      "policy": "Direct billing is available for Daman, Thiqa, AXA, and MetLife. Patients with other insurers pay upfront and receive an itemized invoice for reimbursement. Insurance approval for major procedures can take 24-48 hours."
+    },
+    {
+      "topic": "Payment",
+      "policy": "Cash, all major credit/debit cards, and Apple Pay are accepted. Payment plans are available for treatments above 3,000 AED."
+    },
+    {
+      "topic": "New patients",
+      "policy": "New patients should arrive 15 minutes before their first appointment with a valid Emirates ID or passport and their insurance card. A first-visit dental assessment includes a panoramic X-ray."
+    },
+    {
+      "topic": "Dental emergencies",
+      "policy": "Each branch reserves same-day emergency slots every morning. Patients with severe pain, swelling, trauma, or bleeding should call the branch directly rather than book online, and go to the nearest hospital emergency department for uncontrolled bleeding or facial swelling affecting breathing."
+    },
+    {
+      "topic": "Children",
+      "policy": "Children are welcome at all branches; pediatric dentistry is centered at Khalifa City Dental Clinic. A parent or legal guardian must accompany patients under 18."
+    }
+  ]
+}

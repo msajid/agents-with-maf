@@ -149,6 +149,8 @@ activemq-data/
 
 # Environments
 .env
+.env.*
+!.env.example
 .envrc
 .venv
 env/
@@ -156,6 +158,21 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+
+# Secrets & credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa
+id_rsa.pub
+*credentials*.json
+*service-account*.json
+.azure/
+
+# Azure AI Foundry deployment metadata (project IDs, container registry -- environment-specific)
+.foundry/
 
 # Spyder project settings
 .spyderproject
@@ -222,4 +239,4 @@ __marimo__/
 # example booked appointments under data/patients/*/appointments/) IS tracked,
 # since the demos need it to work right after a fresh clone.
 **/data/patients/*/session.json
-booking_assistant-m3-durable/checkpoints/
+**/checkpoints/

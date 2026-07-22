@@ -1,0 +1,15 @@
+{
+  "appointment_id": "A-24DAD09A",
+  "patient_id": "P1001",
+  "patient_name": "Ayesha Khan",
+  "dentist_id": 1,
+  "dentist_name": "Dr. Jane Smith",
+  "visit_reason": "General cleaning",
+  "slot_id": "S-1-20260811-16",
+  "date": "2026-08-11",
+  "start_time": "16:00",
+  "end_time": "17:00",
+  "branch": "Downtown Dental Clinic",
+  "status": "booked",
+  "created_at": "2026-07-19T16:41:37.610391+00:00"
+}

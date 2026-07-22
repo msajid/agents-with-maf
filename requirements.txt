@@ -7,6 +7,7 @@ agent-framework-devui --pre
 agent-framework-declarative
 agent-framework-foundry --pre
 agent-framework-orchestrations --pre
+agent-framework-foundry-hosting --pre
 jinja2
 azure-monitor-opentelemetry
 tzdata
