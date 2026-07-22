@@ -62,14 +62,6 @@ python workflow.py
 `.env` files are git-ignored on purpose -- never commit real credentials.
 See each folder's own README for exact run instructions.
 
-## A note on the demo data
-
-`booking_assistant-m2` and every `booking_assistant-m3*` folder ship with a
-small seed dataset under `data/` (clinic dentists/slots, two sample
-patients, a couple of example appointments) so the demos work immediately
-after cloning. `data/patients/*/session.json` files are **not** tracked --
-they hold live conversation state and are recreated automatically the
-first time you run an agent.
 
 ## License
 
